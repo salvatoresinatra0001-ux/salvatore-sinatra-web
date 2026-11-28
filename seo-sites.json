@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "purpose": "Read-only SEO audit inventory. Values describe target roots and intended site roles, not verified DNS, indexing, or production health.",
   "policy": {
     "mode": "audit_only",
@@ -23,7 +23,7 @@
       "canonical_candidate": "https://www.salvatoresinatra.it/",
       "status": "netlify_git_production_ready_2026-11-17",
       "audit": true,
-      "note": "Independent primary identity site. Netlify production deploy 6afbe8de750b06b56a987eff uses Git branch main and commit afe8f355971095cc140b7a9d8c4a4b29c4b54f85; latest static quality gate passed. HTTPS www returns production responses; apex and HTTP variants return 301. robots.txt and sitemap.xml return 200. Certificate chain not independently inspected."
+      "note": "Independent primary identity site. Netlify production deploy 6afbe8de750b06b56a987eff is ready and uses Git branch main at commit afe8f355971095cc140b7a9d8c4a4b29c4b54f85; the latest static quality gate and Pages workflow passed. Netlify edge logs (21–28 Nov) show HTTPS www responses 200, apex/HTTP variants 301, robots.txt and sitemap.xml 200, and no 5xx. Certificate chain not independently inspected."
     },
     {
       "name": "Salvatore Sinatra — Italian V10 archive",
@@ -36,7 +36,7 @@
       "canonical_candidate": "https://www.salvatore-sinatra.it/",
       "status": "github_pages_production_deploy_success_2026-11-20",
       "audit": true,
-      "note": "Independent hyphenated identity site. CNAME and canonical use www.salvatore-sinatra.it. Latest commit 23fac2c4f294f939756702faa77afeba04d4890c; GitHub Pages deployment succeeded on 2026-11-20. Keyboard skip link added in this commit. Public page and biography are retrievable over HTTPS; robots.txt and sitemap.xml exist in source. Apex redirect and certificate chain not independently tested."
+      "note": "Independent hyphenated identity site. CNAME and canonical use www.salvatore-sinatra.it. Latest commit 24edeefac0585c5952143edd55735ae99b5532a8 (2026-11-20); the Publish identity site workflow completed successfully on that commit. robots.txt and sitemap.xml exist in source. Public HTTP, apex redirect and certificate chain were not independently verified in this run."
     },
     {
       "name": "Salvatore Sinatra — Web / Identity archive",
@@ -60,9 +60,9 @@
       "sitemap": "sitemap.xml",
       "public_url": "https://www.salvatoresinatraphotography.it/",
       "canonical_candidate": "https://www.salvatoresinatraphotography.it/",
-      "status": "github_pages_production_deploy_success_2026-11-19",
+      "status": "github_pages_production_deploy_success_2026-11-22",
       "audit": true,
-      "note": "Independent photography .it site. CNAME and canonical use www.salvatoresinatraphotography.it. Latest commit 53a3588ed764caad1d71e5e9d2097646869a023d; Pages and publish workflows succeeded on 2026-11-19. Public homepage and biography are retrievable over HTTPS; 14 image assets and local references verified in repository. robots.txt and sitemap.xml exist in source; certificate chain not independently inspected."
+      "note": "Independent photography .it site. CNAME and canonical use www.salvatoresinatraphotography.it. Latest commit e25300aee5b4237228440aee00d920a4c9a884ec (2026-11-22); Pages build and publish workflows succeeded on that commit. Public homepage was retrievable over HTTPS in this run; 14 image assets are present and their Git blob hashes match the 14 corresponding assets in the hyphenated site repository. robots.txt and sitemap.xml exist in source; their live HTTP status and certificate chain were not independently inspected."
     },
     {
       "name": "Salvatore Sinatra — GitHub Pages identity hub",
@@ -274,9 +274,9 @@
       "sitemap": null,
       "public_url": "https://www.salvatoresinatraphotography.net",
       "canonical_candidate": null,
-      "status": "netlify_manual_drop_ready_no_git_source",
+      "status": "netlify_manual_drop_ready_missing_seo_assets_2026-11-28",
       "audit": false,
-      "note": "Independent Netlify project salvatore-sinatra-photography-net; current production deploy 6ad2f85bb72efe8ca0ca1a88 is ready (2026-10-17), deploy_source=drop, manual_deploy=true, no branch/commit_ref and no source zip. Do not merge with .online or .it and do not infer a shared repository. Googlebot received 404 for robots.txt; sitemap not verified. Deploy summary lists curriculum.html and biografia.html; exact /documenti/ routes were not retrievable in the browser check. Do not publish curriculum contents in this registry."
+      "note": "Independent Netlify project salvatore-sinatra-photography-net; production deploy 6ad2f85bb72efe8ca0ca1a88 is ready (published 2026-10-17), deploy_source=drop, manual_deploy=true, no branch/commit_ref and no source zip. Netlify edge logs (21–28 Nov) confirm 404 for robots.txt, sitemap.xml and favicon.ico; no 5xx observed. Deploy summary lists documenti/curriculum.html and documenti/biografia.html, but no requests to those exact paths were observed and public HTTP access was not verified. Do not publish curriculum contents."
     },
     {
       "name": "Salvatore Sinatra Photography .online — Netlify",
@@ -287,9 +287,9 @@
       "sitemap": null,
       "public_url": "https://www.salvatoresinatraphotography.online",
       "canonical_candidate": null,
-      "status": "netlify_manual_drop_ready_no_git_source",
+      "status": "netlify_manual_drop_ready_missing_seo_assets_2026-11-28",
       "audit": false,
-      "note": "Independent Netlify project salvatore-sinatra-photography; current production deploy 6adc1f67c688aab954733438 is ready (2026-10-24), deploy_source=drop, manual_deploy=true, no branch/commit_ref and no source zip. Do not merge with .net or .it and do not infer a shared repository. Googlebot received 404 for robots.txt; sitemap not verified."
+      "note": "Independent Netlify project salvatore-sinatra-photography; production deploy 6adc1f67c688aab954733438 is ready (published 2026-10-24), deploy_source=drop, manual_deploy=true, no branch/commit_ref and no source zip. Netlify edge logs (21–28 Nov) confirm 404 for robots.txt, sitemap.xml and favicon.ico; no 5xx observed. This is a manual-drop traceability limitation, not by itself a deployment failure."
     },
     {
       "name": "Salvatore Sinatra — Fine Art Authorial Photography (Webflow)",
@@ -335,7 +335,7 @@
       "canonical_candidate": "https://www.lucevision.it/",
       "status": "netlify_api_deploy_ready_no_git_commit",
       "audit": false,
-      "note": "Independent Netlify project lucevision-web; current production deploy 6adc16da787b33fdaa82017a is ready (2026-10-24), deploy_source=api, no branch or commit_ref, source zip available. robots.txt returned 200 and sitemap.xml returned 304 in the last 24 hours. The docs/lucevision copy in salvatore-sinatra-web has a separate GitHub Pages canonical and is not confirmed as this production site's source."
+      "note": "Independent Netlify project lucevision-web; production deploy 6adc16da787b33fdaa82017a is ready (published 2026-10-24), deploy_source=api, no branch/commit_ref, source zip available. Netlify edge logs (21–28 Nov) show HTTPS www responses 200, apex/HTTP variants 301, robots.txt 200 and sitemap.xml 200/304; no 5xx observed. The optional sitemap.xml.gz path returned 404 to Bingbot, and /contact returned 404 in several requests (internal-link origin not established). The docs/lucevision copy in salvatore-sinatra-web has a separate GitHub Pages canonical and is not confirmed as this production site's source."
     }
   ]
 }
